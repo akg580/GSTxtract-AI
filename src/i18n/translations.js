@@ -1,0 +1,250 @@
+export const translations = {
+  en: {
+    // Navigation
+    home: 'Home',
+    upload: 'Upload',
+    history: 'History',
+    analytics: 'Analytics',
+    profile: 'Profile',
+    signOut: 'Sign Out',
+    signIn: 'Sign In',
+    signUp: 'Sign Up',
+    
+    // Hero Section
+    heroTitle: 'AI-Powered Invoice Processing',
+    heroSubtitle: 'Extract GST invoice data instantly with AI. Save time, reduce errors, ensure compliance.',
+    getStarted: 'Get Started',
+    learnMore: 'Learn More',
+    
+    // Features
+    features: 'Features',
+    smartExtraction: 'Smart Extraction',
+    smartExtractionDesc: 'AI extracts all invoice details automatically',
+    batchProcessing: 'Batch Processing',
+    batchProcessingDesc: 'Process multiple invoices at once',
+    gstCompliant: 'GST Compliant',
+    gstCompliantDesc: 'Validates GSTIN and tax calculations',
+    invoiceHistory: 'Invoice History',
+    invoiceHistoryDesc: 'Track and search all processed invoices',
+    analytics: 'Analytics Dashboard',
+    analyticsDesc: 'Visualize spending trends and insights',
+    multiLanguage: 'Multi-Language',
+    multiLanguageDesc: 'Support for English, Hindi, and Tamil',
+    
+    // Upload
+    uploadTitle: 'Upload Invoice',
+    uploadSubtitle: 'Drag and drop or click to upload',
+    supportedFormats: 'Supported: PDF, PNG, JPG, JPEG',
+    selectFiles: 'Select Files',
+    uploadMultiple: 'Upload Multiple Invoices',
+    processing: 'Processing',
+    filesSelected: 'files selected',
+    
+    // Processing
+    processingTitle: 'Processing Your Invoice',
+    extractingData: 'Extracting invoice data with AI...',
+    validating: 'Validating GST compliance...',
+    analyzing: 'Analyzing for risks...',
+    almostDone: 'Almost done...',
+    
+    // Results
+    invoiceDetails: 'Invoice Details',
+    invoiceNumber: 'Invoice Number',
+    date: 'Date',
+    vendor: 'Vendor',
+    customer: 'Customer',
+    gstin: 'GSTIN',
+    address: 'Address',
+    lineItems: 'Line Items',
+    description: 'Description',
+    hsn: 'HSN/SAC',
+    quantity: 'Qty',
+    rate: 'Rate',
+    amount: 'Amount',
+    gst: 'GST',
+    paymentSummary: 'Payment Summary',
+    subtotal: 'Subtotal',
+    cgst: 'CGST',
+    sgst: 'SGST',
+    igst: 'IGST',
+    total: 'Total',
+    confidence: 'Confidence',
+    risks: 'Risks & Alerts',
+    noRisks: 'No risks detected',
+    export: 'Export CSV',
+    processAnother: 'Process Another',
+    saveToHistory: 'Save to History',
+    
+    // History
+    historyTitle: 'Invoice History',
+    searchPlaceholder: 'Search invoices...',
+    noInvoices: 'No invoices found',
+    deleteInvoice: 'Delete',
+    viewDetails: 'View Details',
+    
+    // Analytics
+    analyticsTitle: 'Analytics Dashboard',
+    totalInvoices: 'Total Invoices',
+    totalValue: 'Total Value',
+    avgConfidence: 'Avg Confidence',
+    monthlyTrend: 'Monthly Trend',
+    topVendors: 'Top Vendors',
+    
+    // Auth
+    email: 'Email',
+    password: 'Password',
+    fullName: 'Full Name',
+    confirmPassword: 'Confirm Password',
+    forgotPassword: 'Forgot Password?',
+    dontHaveAccount: "Don't have an account?",
+    alreadyHaveAccount: 'Already have an account?',
+    resetPassword: 'Reset Password',
+    
+    // Messages
+    success: 'Success',
+    error: 'Error',
+    invoiceSaved: 'Invoice saved to history',
+    invoiceDeleted: 'Invoice deleted',
+    signInSuccess: 'Signed in successfully',
+    signOutSuccess: 'Signed out successfully',
+    signUpSuccess: 'Account created successfully',
+  },
+  
+  hi: {
+    // Navigation
+    home: 'होम',
+    upload: 'अपलोड करें',
+    history: 'इतिहास',
+    analytics: 'विश्लेषण',
+    profile: 'प्रोफ़ाइल',
+    signOut: 'साइन आउट',
+    signIn: 'साइन इन',
+    signUp: 'साइन अप',
+    
+    // Hero Section
+    heroTitle: 'एआई-संचालित चालान प्रसंस्करण',
+    heroSubtitle: 'एआई के साथ तुरंत जीएसटी चालान डेटा निकालें। समय बचाएं, त्रुटियों को कम करें, अनुपालन सुनिश्चित करें।',
+    getStarted: 'शुरू करें',
+    learnMore: 'और जानें',
+    
+    // Features
+    features: 'विशेषताएं',
+    smartExtraction: 'स्मार्ट निष्कर्षण',
+    smartExtractionDesc: 'एआई स्वचालित रूप से सभी चालान विवरण निकालता है',
+    batchProcessing: 'बैच प्रसंस्करण',
+    batchProcessingDesc: 'एक साथ कई चालान संसाधित करें',
+    gstCompliant: 'जीएसटी अनुपालन',
+    gstCompliantDesc: 'जीएसटीआईएन और कर गणना को मान्य करता है',
+    invoiceHistory: 'चालान इतिहास',
+    invoiceHistoryDesc: 'सभी प्रसंस्कृत चालानों को ट्रैक और खोजें',
+    analytics: 'विश्लेषण डैशबोर्ड',
+    analyticsDesc: 'खर्च के रुझान और अंतर्दृष्टि देखें',
+    multiLanguage: 'बहुभाषी',
+    multiLanguageDesc: 'अंग्रेजी, हिंदी और तमिल के लिए समर्थन',
+    
+    // Upload
+    uploadTitle: 'चालान अपलोड करें',
+    uploadSubtitle: 'अपलोड करने के लिए खींचें और छोड़ें या क्लिक करें',
+    supportedFormats: 'समर्थित: PDF, PNG, JPG, JPEG',
+    selectFiles: 'फ़ाइलें चुनें',
+    uploadMultiple: 'एकाधिक चालान अपलोड करें',
+    processing: 'प्रसंस्करण',
+    filesSelected: 'फ़ाइलें चयनित',
+    
+    // Results
+    invoiceDetails: 'चालान विवरण',
+    invoiceNumber: 'चालान संख्या',
+    date: 'तारीख',
+    vendor: 'विक्रेता',
+    customer: 'ग्राहक',
+    gstin: 'जीएसटीआईएन',
+    address: 'पता',
+    lineItems: 'लाइन आइटम',
+    description: 'विवरण',
+    hsn: 'एचएसएन/एसएसी',
+    quantity: 'मात्रा',
+    rate: 'दर',
+    amount: 'राशि',
+    gst: 'जीएसटी',
+    paymentSummary: 'भुगतान सारांश',
+    subtotal: 'उप-योग',
+    cgst: 'सीजीएसटी',
+    sgst: 'एसजीएसटी',
+    igst: 'आईजीएसटी',
+    total: 'कुल',
+    confidence: 'विश्वास',
+    export: 'सीएसवी निर्यात',
+    processAnother: 'एक और प्रक्रिया',
+  },
+  
+  ta: {
+    // Navigation
+    home: 'முகப்பு',
+    upload: 'பதிவேற்று',
+    history: 'வரலாறு',
+    analytics: 'பகுப்பாய்வு',
+    profile: 'சுயவிவரம்',
+    signOut: 'வெளியேறு',
+    signIn: 'உள்நுழை',
+    signUp: 'பதிவு செய்',
+    
+    // Hero Section
+    heroTitle: 'AI-இயக்கப்படும் இன்வாய்ஸ் செயலாக்கம்',
+    heroSubtitle: 'AI உடன் உடனடியாக GST இன்வாய்ஸ் தரவை பிரித்தெடுக்கவும். நேரத்தை மிச்சப்படுத்து, பிழைகளைக் குறைக்க, இணக்கத்தை உறுதி செய்யவும்.',
+    getStarted: 'தொடங்குங்கள்',
+    learnMore: 'மேலும் அறிக',
+    
+    // Features
+    features: 'அம்சங்கள்',
+    smartExtraction: 'ஸ்மார்ட் பிரித்தெடுத்தல்',
+    smartExtractionDesc: 'AI தானாக அனைத்து இன்வாய்ஸ் விவரங்களையும் பிரித்தெடுக்கிறது',
+    batchProcessing: 'தொகுதி செயலாக்கம்',
+    batchProcessingDesc: 'ஒரே நேரத்தில் பல இன்வாய்ஸ்களைச் செயலாக்கவும்',
+    gstCompliant: 'GST இணக்கம்',
+    gstCompliantDesc: 'GSTIN மற்றும் வரி கணக்கீடுகளை சரிபார்க்கிறது',
+    invoiceHistory: 'இன்வாய்ஸ் வரலாறு',
+    invoiceHistoryDesc: 'அனைத்து செயலாக்கப்பட்ட இன்வாய்ஸ்களையும் கண்காணிக்கவும்',
+    analytics: 'பகுப்பாய்வு டாஷ்போர்டு',
+    analyticsDesc: 'செலவு போக்குகள் மற்றும் நுண்ணறிவுகளைக் காட்சிப்படுத்து',
+    multiLanguage: 'பல மொழி',
+    multiLanguageDesc: 'ஆங்கிலம், இந்தி மற்றும் தமிழ் ஆதரவு',
+    
+    // Upload
+    uploadTitle: 'இன்வாய்ஸை பதிவேற்றவும்',
+    uploadSubtitle: 'இழுத்து விடவும் அல்லது பதிவேற்ற கிளிக் செய்யவும்',
+    supportedFormats: 'ஆதரிக்கப்படுபவை: PDF, PNG, JPG, JPEG',
+    selectFiles: 'கோப்புகளைத் தேர்ந்தெடுக்கவும்',
+    uploadMultiple: 'பல இன்வாய்ஸ்களை பதிவேற்றவும்',
+    processing: 'செயலாக்கம்',
+    filesSelected: 'கோப்புகள் தேர்ந்தெடுக்கப்பட்டன',
+    
+    // Results
+    invoiceDetails: 'இன்வாய்ஸ் விவரங்கள்',
+    invoiceNumber: 'இன்வாய்ஸ் எண்',
+    date: 'தேதி',
+    vendor: 'விற்பனையாளர்',
+    customer: 'வாடிக்கையாளர்',
+    gstin: 'GSTIN',
+    address: 'முகவரி',
+    lineItems: 'வரி உருப்படிகள்',
+    description: 'விளக்கம்',
+    hsn: 'HSN/SAC',
+    quantity: 'அளவு',
+    rate: 'விகிதம்',
+    amount: 'தொகை',
+    gst: 'GST',
+    paymentSummary: 'கொடுப்பனவு சுருக்கம்',
+    subtotal: 'துணை மொத்தம்',
+    cgst: 'CGST',
+    sgst: 'SGST',
+    igst: 'IGST',
+    total: 'மொத்தம்',
+    confidence: 'நம்பிக்கை',
+    export: 'CSV ஏற்றுமதி',
+    processAnother: 'மற்றொன்றை செயலாக்கவும்',
+  }
+};
+
+export const getTranslation = (lang, key) => {
+  return translations[lang]?.[key] || translations['en'][key] || key;
+};
